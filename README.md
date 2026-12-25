@@ -13,3 +13,6 @@
   - `contact.html` — 문의 폼 (Netlify Forms, `contact-thanks.html`로 리다이렉트)
   - `assets/site.css` — 블로그·법적 페이지 공용 스타일시트
   - Google AdSense 광고 슬롯 자리 확보 (승인 후 각 HTML 상단의 주석 처리된 스크립트에 발급 ID 입력)
+- `/visionboard/` — 비전보드 메이커 (한국어): 사진·확언 문구·잡지 글자 타이틀·스티커·위젯으로 비전보드를 만들고 PNG로 저장
+  - `index.html` 파일 하나로 동작 (서버·빌드 불필요, 사진은 브라우저 안에서만 처리, 작업 내용은 기기에 자동 저장)
+  - 다른 사이트에는 이 파일을 그대로 올리거나 iframe으로 넣어 사용 가능
